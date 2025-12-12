@@ -1,0 +1,39 @@
+<html>
+	<head>
+		<title> Motivational App By Ruchi </title>
+		<style>
+			* { font-size:50px;	text-align:center;	margin:auto;	font-family:Cambria;}
+			body { background-color:MediumSeaGreen;}
+			.fc { border:solid;	padding:2%;	width:60%;	border-radius:30px;}
+		</style>
+	</head>
+	<body>
+		<br/>
+		<h1> Motivational App </h1>
+		<br/>
+		
+		<div class="fc">
+			<form onsubmit="show()">
+			<input type="submit"	value="Give Message!" />
+			</form>
+		</div>
+			
+			<br/>
+			<h2 id="msg" ></h2>
+
+		<script>
+			function show()
+			{
+				event.preventDefault();
+				
+				let msg= document.getElementById("msg");
+				let messages= ["Don't stop until you are Proud!","Rise.Try Again.Shine","Your only limit is You.","Show Up even on Hard Days.","Discipline beats Motivation."];
+				let r= parseInt(Math.random()*messages.length);
+				msg.innerHTML= messages[r];
+
+			}
+		</script>
+
+	</body>
+
+</html>
